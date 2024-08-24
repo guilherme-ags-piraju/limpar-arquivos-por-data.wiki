@@ -45,7 +45,7 @@ O projeto utiliza bibliotecas padrão do Python, então não é necessário inst
 
 ## Configuração
 
-### Antes de executar o script, ajuste o arquivo config.ini conforme suas necessidades:
+**Antes de executar o script, ajuste o arquivo config.ini conforme suas necessidades:**
 [CONFIGURACOES]
 
 local_arquivo = D:\Projetos\PRJ002\PRJ002_CLEANING_FILES\OMBR
@@ -61,7 +61,7 @@ data_modificacao: Número de dias de modificação dos arquivos. Arquivos mais a
 Para executar o script, utilize o comando:
 `python main.py`
 
-### Ao executar, você verá a interface de linha de comando que permitirá:
+**Ao executar, você verá a interface de linha de comando que permitirá:**
 
 Listar arquivos no diretório
 
