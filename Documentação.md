@@ -29,7 +29,9 @@ PRJ002_CLEANING_FILES/
 ## Arquivos Principais
 
 config.ini: Arquivo de configuração que define o diretório base e a data limite para exclusão dos arquivos.
+
 main.py: Script principal que contém a lógica de interface com o usuário e chama as funções necessárias.
+
 app.py: Contém as funções que realizam a listagem e exclusão dos arquivos com base nas configurações fornecidas.
 
 ## Instalação
@@ -51,6 +53,7 @@ local_arquivo = D:\Projetos\PRJ002\PRJ002_CLEANING_FILES\OMBR
 data_modificacao = 30
 
 local_arquivo: Caminho do diretório onde os arquivos e pastas a serem analisados estão localizados.
+
 data_modificacao: Número de dias de modificação dos arquivos. Arquivos mais antigos que este número de dias serão considerados para exclusão.
 
 ## Execução
@@ -61,12 +64,16 @@ Para executar o script, utilize o comando:
 ### Ao executar, você verá a interface de linha de comando que permitirá:
 
 Listar arquivos no diretório
+
 Apagar os arquivos
+
 Sair do programa
+
 Escolha a opção desejada e siga as instruções na tela.
 
 ## Funcionalidades Detalhadas
-Listar Arquivos
+**Listar Arquivos**
+
 Esta função (funcao_listador_arquivos) lista os arquivos e pastas que atendem aos critérios de exclusão, exibindo informações relevantes antes de qualquer ação de exclusão ser tomada.
 
 ## Excluir Arquivos
@@ -88,4 +95,4 @@ Validação do programa
 
 Sinta-se à vontade para abrir issues ou pull requests se encontrar problemas ou desejar adicionar novas funcionalidades.
 
-Este README fornece uma introdução abrangente ao projeto, explicando como ele funciona, como configurá-lo e como usá-lo. Você pode ajustar os detalhes conforme necessário para melhor refletir as especificidades de seu projeto.
+Esta documentação fornece uma introdução abrangente ao projeto, explicando como ele funciona, como configurá-lo e como usá-lo. Você pode ajustar os detalhes conforme necessário para melhor refletir as especificidades de seu projeto.
