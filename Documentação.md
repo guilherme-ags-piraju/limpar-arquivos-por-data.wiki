@@ -7,21 +7,24 @@ O PRJ002_CLEANING_FILES é um script Python automatizado que auxilia na limpeza 
 ## Funcionalidades
 
 Listar Arquivos: Listagem de arquivos modificados antes de uma data limite e com nomes de exatamente 40 caracteres.
+
 Excluir Arquivos: Excluir arquivos e suas respectivas pastas, conforme critérios de data de modificação e comprimento do nome.
+
 Configurabilidade: Configuração simplificada através de um arquivo .ini.
-Estrutura do Projeto
 
-### PRJ002_CLEANING_FILES/
+## Estrutura do Projeto
 
-### │
+PRJ002_CLEANING_FILES/
 
-### ├── README.md
+│
 
-### ├── config.ini
+├── README.md
 
-### ├── main.py
+├── config.ini
 
-### └── app.py
+├── main.py
+
+└── app.py
 
 ## Arquivos Principais
 
